@@ -18,6 +18,7 @@ pwd
 ```
 
 **Output:**
+<img width="606" height="92" alt="Screenshot 2026-12-03 090956" src="https://github.com/user-attachments/assets/861e901c-97d8-40c4-9491-d1bc1fd17034" />
 
 
 ### 2. `ls` Command
@@ -30,6 +31,7 @@ ls
 ```
 
 **Output:**
+<img width="586" height="693" alt="Screenshot 2026-12-03 091010" src="https://github.com/user-attachments/assets/6a116f44-5d3e-4f11-9d9f-55406f4920db" />
 
 ### 3. `cd` Command
 
@@ -41,6 +43,7 @@ cd <directory_name>
 ```
 
 **Output:**
+<img width="617" height="87" alt="Screenshot 2026-12-03 091027" src="https://github.com/user-attachments/assets/553d569e-52e8-457f-8da3-88e4d9700ce7" />
 
 ### 4. `mkdir` Command
 
@@ -52,6 +55,7 @@ mkdir <directory_name>
 ```
 
 **Output:**
+<img width="386" height="63" alt="Screenshot 2026-12-03 091751" src="https://github.com/user-attachments/assets/26aa5fc6-512a-4487-b073-fd82314501bd" />
 
 ### 5. `rmdir` Command
 
@@ -63,6 +67,7 @@ rmdir <directory_name>
 ```
 
 **Output:**
+<img width="391" height="63" alt="Screenshot 2026-12-03 091757" src="https://github.com/user-attachments/assets/77d7793c-156b-4424-bc11-e96a32174fb0" />
 
 
 
@@ -76,6 +81,7 @@ touch [FILE]
 ```
 
 **Output:**
+<img width="398" height="56" alt="Screenshot 2026-12-03 091810" src="https://github.com/user-attachments/assets/1cb463b4-bab2-4740-b098-b17ccb83f3a3" />
 
 ### 7. `cp` Command
 
@@ -85,6 +91,7 @@ The `cp` command is used to copy files or directories.
 ```bash
 cp <source_file> <destination_file>
 ```
+<img width="415" height="65" alt="Screenshot 2026-12-03 091817" src="https://github.com/user-attachments/assets/e566886b-2624-40ab-b37e-331804fd0654" />
 
 **Output:**
 
@@ -96,8 +103,9 @@ The `mv` command is used to move a file or directory from one location to anothe
 ```bash
 mv <file_name> <directory_path>
 ```
+<img width="393" height="52" alt="Screenshot 2026-12-03 091824" src="https://github.com/user-attachments/assets/123d016d-94cc-4138-8909-003fa78d72eb" />
 
-### 8. `rm` Command
+### 9. `rm` Command
 
 `rm` is used to delete a file
 
@@ -107,8 +115,9 @@ rm <file_name>
 ```
 
 **Output:**
+<img width="395" height="58" alt="Screenshot 2026-12-03 091840" src="https://github.com/user-attachments/assets/9af37167-db75-43bd-bd26-a3b67f6b3c94" />
 
-### 9. `clear` Command
+### 10. `clear` Command
 
 The `clear` command clears the terminal screen.
 
@@ -118,12 +127,10 @@ clear
 ```
 
 **Output:**
+<img width="402" height="60" alt="Screenshot 2026-12-03 091858" src="https://github.com/user-attachments/assets/3fa874c7-c4e6-4b21-9965-2137d0f64d72" />
 
 
-
-**Output:**
-
-### 10. `date` Command
+### 11. `date` Command
 
 The `date` displays current date and time.
 
@@ -133,8 +140,9 @@ date
 ```
 
 **Output:**
+<img width="411" height="92" alt="Screenshot 2026-12-03 091912" src="https://github.com/user-attachments/assets/69f16c17-38b8-49a7-aead-62efd4b4bd2d" />
 
-### 11. `whoami` Command
+### 12. `whoami` Command
 
 The `whoami` command displays the username.
 
@@ -144,204 +152,9 @@ whoami
 ```
 
 **Output:**
+<img width="411" height="83" alt="Screenshot 2026-12-03 091918" src="https://github.com/user-attachments/assets/0f1bbae4-2513-4cd5-b418-a3665092a8d1" />
 
-### 13. `tail` Command
 
-The `tail` command displays the last 10 lines of a file.
-
-**Syntax:**
-```bash
-tail <file_name>
-```
-
-**Output:**
-
-### 14. `id` Command
-
-The `id` command displays the user ID (UID) and group ID (GID).
-
-**Syntax:**
-```bash
-id
-```
-
-**Output:**
-
-### 15. `grep` Command
-
-The `grep` command is used to search for a pattern within files.
-
-**Syntax:**
-```bash
-command | grep <search_word>
-```
-
-**Output:**
-
-### 16. `tr` Command
-
-The `tr` command is used to translate or delete characters.
-
-**Syntax:**
-```bash
-command | tr <old> <new>
-```
-
-**Output:**
-
-### 17. `chmod` Command
-
-The `chmod` command is used to change the access mode (permissions) of a file.
-
-**Syntax:**
-```bash
-chmod <options> <permissions> <file_name>
-```
-
-**Output:**
-
-### 18. `tar` Command
-
-The `tar` command is used to create or extract archive files.
-
-**Syntax:**
-```bash
-tar [options] [archive-file] [files_to_archive]
-```
-
-**Output:**
-
-### 19. `chown` Command
-
-The `chown` command is used to change the ownership of a file.
-
-**Syntax:**
-```bash
-chown <owner_name> <file_name>
-```
-
-**Output:**
-
-### 20. `make` Command
-
-The `make` command is used to build and maintain groups of programs.
-
-**Syntax:**
-```bash
-make [-f makefile] [options] [targets]
-```
-
-**Output:**
-
-### 21. `ifconfig` Command
-
-The `ifconfig` command is used to configure network interfaces.
-
-**Syntax:**
-```bash
-ifconfig [options] [interface]
-```
-
-**Output:**
-
-### 22. `chmod 777` Command
-
-The `chmod 777` command gives read, write, and execute permissions to the owner, group, and others.
-
-**Syntax:**
-```bash
-chmod 777 <file_name>
-chmod -R 777 /path/to/file/or/folder
-```
-
-**Output:**
-
-### 23. `host` Command
-
-The `host` command is used to display the IP address for a given domain name.
-
-**Syntax:**
-```bash
-host <domain_name> or <ip_address>
-```
-
-**Output:**
-
-### 24. `gzip` Command
-
-The `gzip` command is used to compress files, replacing the original file with a compressed one with a `.gz` extension.
-
-**Syntax:**
-```bash
-gzip <file1> <file2> <file3>...
-```
-
-**Output:**
-
-### 25. `sort` Command
-
-The `sort` command is used to sort the contents of a file alphabetically.
-
-**Syntax:**
-```bash
-sort <file_name>
-```
-
-**Output:**
-
-### 26. `cal` Command
-
-The `cal` command displays the current month's calendar with the current date highlighted.
-
-**Syntax:**
-```bash
-cal
-```
-
-**Output:**
-
-### 27. `clear` Command
-
-The `clear` command clears the terminal screen.
-
-**Syntax:**
-```bash
-clear
-```
-
-**Output:**
-
-### 28. `mail` Command
-
-The `mail` command is used to send emails from the command line.
-
-**Syntax:**
-```bash
-mail
-```
-
-**Output:**
-
-### 29. `df` Command
-
-The `df` command displays the disk space usage of file systems.
-
-**Syntax:**
-```bash
-df
-```
-
-**Output:**
-
-### 30. `find` Command
-
-The `find` command is used to search for files in a directory hierarchy.
-
-**Syntax:**
-```bash
-find <directory> -name <file_name>
-```
-
-**Output:**
 
 ## Result
+Thus, various basic linux commands have been executed
