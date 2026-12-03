@@ -6,18 +6,9 @@
 
 Linux commands are executed in the terminal, which is case-sensitive. This guide covers some basic and advanced commands used in Linux.
 
-### 1. `ls` Command
 
-The `ls` command is used to display a list of contents in a directory.
 
-**Syntax:** 
-```bash
-ls
-```
-
-**Output:**
-
-### 2. `pwd` Command
+### 1. `pwd` Command
 
 The `pwd` command displays the location of the current working directory.
 
@@ -28,29 +19,19 @@ pwd
 
 **Output:**
 
-### 3. `mkdir` Command
 
-The `mkdir` command is used to create a new directory.
+### 2. `ls` Command
 
-**Syntax:**
+The `ls` command is used to display a list of contents in a directory.
+
+**Syntax:** 
 ```bash
-mkdir <directory_name>
+ls
 ```
 
 **Output:**
 
-### 4. `rmdir` Command
-
-The `rmdir` command is used to delete a directory.
-
-**Syntax:**
-```bash
-rmdir <directory_name>
-```
-
-**Output:**
-
-### 5. `cd` Command
+### 3. `cd` Command
 
 The `cd` command is used to change the current directory.
 
@@ -61,13 +42,37 @@ cd <directory_name>
 
 **Output:**
 
-### 6. `cat` Command
+### 4. `mkdir` Command
 
-The `cat` command is used to create, display, and concatenate files.
+The `mkdir` command is used to create a new directory.
 
 **Syntax:**
 ```bash
-cat [OPTION]... [FILE]...
+mkdir <directory_name>
+```
+
+**Output:**
+
+### 5. `rmdir` Command
+
+The `rmdir` command is used to delete a directory.
+
+**Syntax:**
+```bash
+rmdir <directory_name>
+```
+
+**Output:**
+
+
+
+### 6. `touch` Command
+
+The `touch` command is used to create a new file.
+
+**Syntax:**
+```bash
+touch [FILE]
 ```
 
 **Output:**
@@ -83,29 +88,7 @@ cp <source_file> <destination_file>
 
 **Output:**
 
-### 8. `gedit` Command
-
-`gedit` is a general-purpose text editor used to create and edit text files.
-
-**Syntax:**
-```bash
-gedit <file_name>
-```
-
-**Output:**
-
-### 9. `su` Command
-
-The `su` command provides administrative access to another user.
-
-**Syntax:**
-```bash
-su <username>
-```
-
-**Output:**
-
-### 10. `mv` Command
+### 8. `mv` Command
 
 The `mv` command is used to move a file or directory from one location to another.
 
@@ -114,26 +97,50 @@ The `mv` command is used to move a file or directory from one location to anothe
 mv <file_name> <directory_path>
 ```
 
-**Output:**
+### 8. `rm` Command
 
-### 11. `rename` Command
-
-The `rename` command is used to rename files.
+`rm` is used to delete a file
 
 **Syntax:**
 ```bash
-rename 's/old-name/new-name/' <files>
+rm <file_name>
 ```
 
 **Output:**
 
-### 12. `head` Command
+### 9. `clear` Command
 
-The `head` command displays the first 10 lines of a file.
+The `clear` command clears the terminal screen.
 
 **Syntax:**
 ```bash
-head <file_name>
+clear
+```
+
+**Output:**
+
+
+
+**Output:**
+
+### 10. `date` Command
+
+The `date` displays current date and time.
+
+**Syntax:**
+```bash
+date
+```
+
+**Output:**
+
+### 11. `whoami` Command
+
+The `whoami` command displays the username.
+
+**Syntax:**
+```bash
+whoami
 ```
 
 **Output:**
